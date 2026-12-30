@@ -1,0 +1,20 @@
+{
+  "site": "usa-platefulvacuumsealer",
+  "words": 2910,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spaced": 0
+  },
+  "bannedCount": 0,
+  "bannedHits": [],
+  "excl": 0,
+  "missingStopsCount": 0,
+  "missingStopsSample": [],
+  "prefixDups": [],
+  "missingImgs": [],
+  "maxSiblingOverlap": 9.23,
+  "maxOverlapSib": "platefulvacuumsealer",
+  "identicalSentences": 51
+}
