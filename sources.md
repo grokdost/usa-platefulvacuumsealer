@@ -14,3 +14,7 @@
 - https://platefulsealer.com/
 - https://www.plateful.co/pages/reviews
 - https://bakingbakewaresets.com/plateful-vacufresh-sealer-review/
+
+## Dec 31 update (2026-12-31)
+- Title set to: Plateful Vacuum Sealer | As Seen On TV
+- Official/public review source: https://www.plateful.co/pages/reviews
